@@ -9,7 +9,7 @@ This bot is for the productive argumentation of the Christian faith. This may co
 
 ## What are the future plans for this bot? 
 
-I plan having a huge update, come December 25th aka Christmas day. I will not release anything into the public about the contents of this update until that day comes. 
+I will have slash command available for some of the commands in this bot by march.
 
 ## How can I contact you? 
 
